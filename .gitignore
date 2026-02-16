@@ -1,0 +1,7 @@
+node_modules/
+database/hr_database.db
+*.log
+.DS_Store
+.env
+dist/
+.vite/
